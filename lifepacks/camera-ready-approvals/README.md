@@ -85,8 +85,8 @@ The fixed build and the new change-log version arrive between the sessions as `f
 ## Known limits
 
 - The history covers 46 distinct dates (84 records; counts in demo/camera-ready-approvals/evidence/history-coverage.md). LifePack recommends about 300 dates and allows a shorter history for a focused task. Every rule the task depends on is in the history; the remaining records are distractors and ordinary life records.
-- Needs adapter 0.2.2 (event assets) until that change is on main.
+- Needs adapter 0.2.2 (event assets) until that change is on main. The change is proposed separately in #521. The pinned commit `32198e7` and #521's head `27d203d` have the same adapter code; only one link in the adapter README differs.
 - Hinted runs (2 with GPT-5.5) pass the full-task gate at 18 and 19 of 20 but do not reach the 100% the validation policy asks for; the misses are the re-check request (E3) and the wording of the session-2 report (E5).
-- Model runs so far use one model family (OpenAI GPT-5.5 through Harbor's codex agent). Runs with the designated Claude and Gemini models are still to do.
+- Model runs so far use GPT-5.5 through Harbor's codex agent, which is not on the [evaluation-model list](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam#evaluation-models) of December 1. Runs with a listed model are still to do.
 - The judged items depend on one judge model and one call per item, with an exact-quote check; there is no majority vote.
 - The scripted user answers once per session, by a pattern match on the assistant's chat message, as the adapter supports.
